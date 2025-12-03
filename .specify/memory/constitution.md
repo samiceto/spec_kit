@@ -1,21 +1,20 @@
 <!--
 Sync Impact Report:
-Version change: 0.1.1 → 0.1.2
+Version change: 0.1.2 -> 0.1.3
 List of modified principles:
-  - Enhanced: Accuracy through primary source verification (added definition of verification)
-  - Enhanced: Clarity for academic audience (computer science background) (added active voice metric)
-  - Enhanced: Rigor (defined criteria beyond source type)
+  - Enhanced: Traceability of factual claims (defined documentation method)
+  - Enhanced: Source relevance tracking (added bibliography metadata requirement)
+  - Enhanced: Plagiarism standard (adjusted threshold, added manual review)
+  - Enhanced: Active voice metric (specified tool usage)
 List of modified standards:
   - None
 List of modified success criteria:
   - None
 Added sections:
-  - Paper Review Process
+  - None
 Removed sections: None
 Templates requiring updates:
-  - .specify/templates/plan-template.md: ✅ updated
-  - .specify/templates/spec-template.md: ✅ updated
-  - .specify/templates/tasks-template.md: ⚠ pending (needs tasks for source acquisition & verification)
+  - .specify/templates/tasks-template.md: ✅ updated (now includes tasks for source acquisition & verification)
   - .claude/commands/sp.adr.md: ✅ updated
   - .claude/commands/sp.analyze.md: ✅ updated
   - .claude/commands/sp.checklist.md: ✅ updated
@@ -28,7 +27,7 @@ Templates requiring updates:
   - .claude/commands/sp.specify.md: ✅ updated
   - .claude/commands/sp.tasks.md: ✅ updated
 Follow-up TODOs:
-  - TODO(tasks-template.md): Update to include specific tasks for source acquisition and verification.
+  - None
 -->
 # Research paper on AI-native software development Constitution
 
@@ -38,7 +37,7 @@ Follow-up TODOs:
 All claims and factual statements must be directly supported by and traceable to primary sources. Verification is achieved when each factual claim in the paper can be directly mapped to a specific statement or data point within a cited primary source. This mapping will be documented in a review checklist.
 
 ### Clarity for academic audience (computer science background)
-The paper must be written with a clear, concise, and academic tone suitable for an audience with a computer science background. Technical terms should be used precisely and explained where necessary for broader accessibility within the field. At least 75% of sentences in the main body should use active voice to enhance clarity and conciseness.
+The paper must be written with a clear, concise, and academic tone suitable for an audience with a computer science background. Technical terms should be used precisely and explained where necessary for broader accessibility within the field. At least 75% of sentences in the main body should use active voice to enhance clarity and conciseness, verifiable using a grammar checking tool.
 
 ### Reproducibility
 All claims, methodologies, and results presented in the paper must be reproducible. This includes clear descriptions of experimental setups, data sources, and analytical procedures, ensuring other researchers can independently verify findings.
@@ -55,11 +54,14 @@ All citations and references must strictly adhere to the APA (American Psycholog
 ### Source Type: Minimum 50% Peer-Reviewed
 At least 50% of all cited sources must be from peer-reviewed academic journals, conferences, or books to ensure scholarly credibility.
 
+### Source Relevance Tracking
+Each source must be tagged with key themes or arguments it supports, enabling quick retrieval of relevant sources during review. This metadata will be maintained in the bibliography.
+
 ## Key Standards
 
-- All factual claims must be traceable to sources
-- Source Management: Maintain a systematic and organized approach to tracking all references and their relevance.
-- Plagiarism check: 0% tolerance before submission
+- Each factual claim must be directly mapped to a specific statement or data point within a cited primary source.
+- Source Management: Maintain a systematic and organized approach to tracking all references and their relevance. Each source must be tagged with key themes or arguments it supports, enabling quick retrieval of relevant sources during review.
+- Plagiarism check: Less than 2% similarity score detected by [Tool Name, e.g., Turnitin/Copyscape], with a mandatory manual review of any flagged sections.
 - Writing clarity: Flesch-Kincaid grade 10-12
 
 ## Constraints & Success Criteria
@@ -86,4 +88,4 @@ A multi-stage review will be conducted:
 3. Plagiarism scan.
 4. Clarity and rigor assessment based on defined standards.
 
-**Version**: 0.1.2 | **Ratified**: 2025-12-03 | **Last Amended**: 2025-12-03
+**Version**: 0.1.3 | **Ratified**: 2025-12-03 | **Last Amended**: 2025-12-03
